@@ -1,0 +1,5 @@
+Name,Age,Email,Score,City
+Alice,20,alice@example.com,85.5,Delhi
+Bob,,bob@example.com,91,Mumbai
+Chandra,19,not-an-email,105,Pune
+Dev,17,dev@example.com,-3,

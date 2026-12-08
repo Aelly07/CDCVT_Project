@@ -1,0 +1,4 @@
+row,column,issue,value,details
+4,Email,type,not-an-email,Expected a valid email.
+4,Score,range,105,Must be at most 100.
+5,Score,range,-3,Must be at least 0.

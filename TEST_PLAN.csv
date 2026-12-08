@@ -1,0 +1,11 @@
+Test Case ID,Module Name,Test Case Description,Input Data / Parameters,Expected Output / Numerical Tolerance,Actual Output,Test Status,Remarks
+TC01,Input reader,Read provided sample CSV,sample_data.csv,5 data rows and 5 columns; successful load,To be recorded after execution,Not Executed,Run on your machine
+TC02,Cleaning,Trim padded values,Sample row with " Alice  ",Output value is Alice,To be recorded after execution,Not Executed,Run on your machine
+TC03,Cleaning,Remove exact repeated row,Sample contains repeated Alice row,One exact duplicate removed,To be recorded after execution,Not Executed,Run on your machine
+TC04,Cleaning,Keep duplicates option,Same sample with --keep-duplicates,No duplicate rows removed,To be recorded after execution,Not Executed,Run on your machine
+TC05,Validation,Required blank field,Row with empty Email,Required issue reported for Email,To be recorded after execution,Not Executed,Run on your machine
+TC06,Validation,Type validation,Age value abc with integer type,Type issue reported for Age,To be recorded after execution,Not Executed,Create a temporary input CSV
+TC07,Validation,Minimum range boundary,Score exactly 0,No minimum-range issue,To be recorded after execution,Not Executed,Create a temporary input CSV
+TC08,Validation,Maximum range violation,Score 101 with max 100,Maximum-range issue reported,To be recorded after execution,Not Executed,Create a temporary input CSV
+TC09,Validation,Allowed value violation,City Berlin with sample rules,Allowed-value issue reported,To be recorded after execution,Not Executed,Create a temporary input CSV
+TC10,Error handling,Missing input file,Use nonexistent.csv,Readable error and nonzero exit,To be recorded after execution,Not Executed,Run on your machine

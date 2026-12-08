@@ -1,0 +1,7 @@
+{
+  "required": ["Name", "Email"],
+  "types": {"Age": "integer", "Score": "number", "Email": "email"},
+  "ranges": {"Age": {"min": 0, "max": 120}, "Score": {"min": 0, "max": 100}},
+  "allowed_values": {"City": ["Delhi", "Mumbai", "Pune", "Chennai"]},
+  "unique": ["Email"]
+}
